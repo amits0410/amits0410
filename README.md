@@ -1,22 +1,21 @@
-# Hi, I’m Amit Shachar
+# Hi, I'm Amit 👋
 
-I’m a Computer Science and Mathematics undergraduate at the Hebrew University of Jerusalem. I enjoy solving problems, learning how software works, and turning ideas into usable tools.
+I'm a Computer Science and Mathematics student at the Hebrew University of Jerusalem. I enjoy exploring new ideas, figuring out how things work, and building stuff just to see what's possible. If something I create ends up being useful to someone else, even better.
 
-## Selected projects
+## Things I've built
 
-### [SubsLab](https://github.com/amits0410/SubsLab) · Python
-An offline desktop subtitle editor with local speech-to-text, Hebrew/RTL editing, and subtitle export. I selected the transcription model and designed the application architecture and workflow.
+### [SubsLab](https://github.com/amits0410/SubsLab) | Python
+A desktop subtitle editor with offline speech-to-text, Hebrew transcription and subtitle editing. I selected the transcription model and designed the application's architecture and workflow.
 
-[Repository](https://github.com/amits0410/SubsLab) · [Windows and macOS releases](https://github.com/amits0410/SubsLab/releases/latest)
-
-### [Localight](https://github.com/amits0410/Localight) · Java / Android
-A native Android app for controlling compatible Wi-Fi RGB bulbs directly over the local network, without a cloud account.
-
-[Repository](https://github.com/amits0410/Localight) · [Community preview](https://github.com/amits0410/Localight/releases)
+### [Localight](https://github.com/amits0410/Localight) | Java
+An Android app for controlling compatible smart bulbs directly over Wi-Fi, without relying on the cloud.
 
 ## Technical background
 
-- Languages: Python, C, C++, Java
-- Coursework: algorithms, data structures, object-oriented programming, probability and linear algebra
+**Languages:** Python, C, C++, Java
 
-Open to student and entry-level software opportunities.
+**Computer Science:** Algorithms, Data Structures, Object-Oriented Programming
+
+**Mathematics:** Discrete Mathematics, Linear Algebra, Multivariable Calculus, Probability Theory, Algebraic Structures
+
+Always curious, always learning, and open to new opportunities.
